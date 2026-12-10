@@ -1,4 +1,4 @@
-# Ex05 SLOT Time Table
+# Ex04 SLOT Time Table
 ## Date:30-10-26
 
 ## AIM
